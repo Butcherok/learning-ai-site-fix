@@ -18,12 +18,20 @@ export default function Header() {
             <a key={l.href} href={l.href} className="text-stone-700 hover:text-amber-800">{l.label}</a>
           ))}
         </nav>
-        <button className="md:hidden text-3xl" onClick={() => setOpen(!open)}>☰</button>
+        <button
+          className="md:hidden text-3xl w-11 h-11"
+          aria-label={open ? 'Close menu' : 'Open menu'}
+          aria-expanded={open}
+          aria-controls="mobile-nav"
+          onClick={() => setOpen(!open)}
+        >
+          {open ? '✕' : '☰'}
+        </button>
       </div>
       {open && (
-        <nav className="md:hidden absolute top-16 left-0 w-full bg-white flex flex-col gap-4 p-6 z-0">
+        <nav id="mobile-nav" className="md:hidden absolute top-16 left-0 w-full bg-white flex flex-col gap-4 p-6 z-0">
           {links.map((l) => (
-            <a key={l.href} href={l.href} className="text-stone-700">{l.label}</a>
+            <a key={l.href} href={l.href} className="text-stone-700 py-1" onClick={() => setOpen(false)}>{l.label}</a>
           ))}
         </nav>
       )}
