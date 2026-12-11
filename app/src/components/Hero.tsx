@@ -1,10 +1,10 @@
 export default function Hero() {
   return (
-    <section className="relative bg-amber-50 py-24">
+    <section className="relative overflow-hidden bg-amber-50 py-16 md:py-24">
       <div className="absolute -right-40 top-0 w-[600px] h-[600px] rounded-full bg-amber-200 opacity-60 blur-3xl" />
-      <div className="relative max-w-6xl mx-auto px-6 flex gap-12 items-center">
+      <div className="relative max-w-6xl mx-auto px-6 flex flex-col md:flex-row gap-12 items-center">
         <div className="flex-1">
-          <h1 className="text-6xl font-extrabold leading-tight text-amber-950">
+          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight text-amber-950">
             Small-batch coffee, roasted with care
           </h1>
           <p className="mt-6 text-lg text-stone-700">
@@ -14,7 +14,7 @@ export default function Hero() {
             Shop the roast
           </button>
         </div>
-        <div className="w-[420px] h-[420px] shrink-0 rounded-3xl bg-gradient-to-br from-amber-700 to-amber-950 flex items-center justify-center text-9xl">
+        <div className="w-full max-w-[420px] aspect-square shrink-0 rounded-3xl bg-gradient-to-br from-amber-700 to-amber-950 flex items-center justify-center text-9xl">
           ☕
         </div>
       </div>
