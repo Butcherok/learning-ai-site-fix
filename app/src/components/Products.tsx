@@ -12,7 +12,7 @@ export default function Products() {
     <section id="products" className="py-20 bg-amber-50">
       <div className="max-w-6xl mx-auto px-6">
         <h2 className="text-4xl font-bold text-center text-amber-950">Our coffees</h2>
-        <div className="mt-12 grid grid-cols-3 gap-6">
+        <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {products.map((p) => (
             <article key={p.name} className="bg-white rounded-2xl overflow-hidden shadow">
               <div className={`h-40 bg-gradient-to-br ${p.color} flex items-center justify-center text-6xl`}>🫘</div>
