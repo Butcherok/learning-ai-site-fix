@@ -1,10 +1,10 @@
 @import "tailwindcss";
 
-/* base reset */
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+/* Tailwind v4 already ships a reset (preflight). Custom base rules go in
+   @layer base so they never beat utility classes such as px-8 or py-3. */
+@layer base {
+html {
+  scroll-padding-top: 5rem; /* sticky header height + gap */
 }
 
 body {
@@ -14,12 +14,11 @@ body {
 }
 
 button {
-  padding: 0;
-  border: none;
   cursor: pointer;
 }
 
-input,
-textarea {
-  outline: none;
+:focus-visible {
+  outline: 3px solid #92400e;
+  outline-offset: 2px;
+}
 }
