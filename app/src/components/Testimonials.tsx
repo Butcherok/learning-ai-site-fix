@@ -12,7 +12,7 @@ export default function Testimonials() {
   return (
     <section id="reviews" className="py-20 max-w-6xl mx-auto px-6">
       <h2 className="text-4xl font-bold text-center text-amber-950">What customers say</h2>
-      <div className="mt-12 relative w-[700px] mx-auto bg-white rounded-2xl shadow p-10 h-40 overflow-hidden">
+      <div aria-live="polite" className="mt-12 relative w-full max-w-[700px] mx-auto bg-white rounded-2xl shadow p-6 sm:p-10 min-h-48">
         <p className="text-xl italic text-stone-700">“{r.text}”</p>
         <p className="mt-4 font-semibold text-amber-900">— {r.name}</p>
       </div>
