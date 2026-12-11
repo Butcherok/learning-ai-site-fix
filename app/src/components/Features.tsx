@@ -8,7 +8,7 @@ export default function Features() {
   return (
     <section id="features" className="py-20 max-w-6xl mx-auto px-6">
       <h2 className="text-4xl font-bold text-center text-amber-950">Why Pine &amp; Pixel</h2>
-      <div className="mt-12 flex gap-8">
+      <div className="mt-12 flex flex-col md:flex-row gap-8">
         {features.map((f) => (
           <div key={f.title} className="flex-1 bg-white rounded-2xl p-8 shadow">
             <div className="text-5xl">{f.icon}</div>
