@@ -1,0 +1,22 @@
+import { useState } from 'react'
+
+export default function Contact() {
+  const [sent, setSent] = useState(false)
+  return (
+    <section id="contact" className="py-20 bg-amber-50">
+      <div className="max-w-6xl mx-auto px-6">
+        <h2 className="text-4xl font-bold text-center text-amber-950">Say hello</h2>
+        <form
+          className="mt-12 mx-auto w-[480px] bg-white rounded-2xl shadow p-8 flex flex-col gap-4"
+          onSubmit={(e) => { e.preventDefault(); setSent(true) }}
+        >
+          <input className="border border-stone-300 rounded-lg px-4 py-3" placeholder="Your name" required />
+          <input className="border border-stone-300 rounded-lg px-4 py-3" type="email" placeholder="Email" required />
+          <textarea className="border border-stone-300 rounded-lg px-4 py-3 h-32" placeholder="Message" required />
+          <button className="bg-amber-800 text-white px-6 py-3 rounded-lg font-semibold">Send message</button>
+          {sent && <p className="text-green-700">Thanks! We will reply within a day.</p>}
+        </form>
+      </div>
+    </section>
+  )
+}

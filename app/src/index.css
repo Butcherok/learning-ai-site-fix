@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/* base reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  color: #3b2a1f;
+  background: #fffaf3;
+}
+
+button {
+  padding: 0;
+  border: none;
+  cursor: pointer;
+}
+
+input,
+textarea {
+  outline: none;
+}
